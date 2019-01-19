@@ -4,9 +4,8 @@
 ~~~~~~~~~~~~~~~~~~~~~~~~~         2018-09-21        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Introduktion:
+## Introduktion:
 Verktyg som används i denna handledning är VIM(Vi Improved)
 Handledningen kommer vara uppdelad i sektioner som besvarar frågor vilka förklarar
 olika funktioner och hur de används.
@@ -16,7 +15,7 @@ I detta läge behövs inga prefix anges för att utföra kommandon.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Vad är text och kommandmode? Innefattar även hur de används
+## Vad är text och kommandmode? Innefattar även hur de används
 
 När textmode är aktiverat kan en användare mata in karaktärer i en fil för att spara dessa i ett filsystem.
 I VIM startar man detta läge genom att trycka på 'i'. Finns fler sätt att starta textmode 'O' och 'o' skapar en ny
@@ -31,7 +30,7 @@ Ett exmpel är det vanligaste för att stänga ner VIM ':q'
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Hur startar man och avslutar VIM? Innefattar även spara och öppna fil.
+## Hur startar man och avslutar VIM? Innefattar även spara och öppna fil.
 
 VIM körs via en terminal och finns det installerat på din maskin så är det bara att ange kommando vim.
 Vill du öppna en specifik fil så görs detta med kommando vim <FILNAMN>.
@@ -42,7 +41,7 @@ För att avsluta och spara ändringar anger man ':wq'
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Hur sker navigering i text?
+## Hur sker navigering i text?
 
 Du kan uppnå navigering i text på olika sätta bereonde på vilke mode du befinner dig i.
 Är du i normal mode sker simpel navigering med hjkl. 
@@ -68,7 +67,7 @@ Ett exempel är att flytta markören 3 ord frammåt: '3w'
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Hur kan manipulation av text i VIM ske?
+## Hur kan manipulation av text i VIM ske?
 
 Ett bra sätt att markera text i VIM är att använda kommandot 'v' vilket sätter en i Visual mode. I visual mode kan 
 text markeras för att lättare specifiera ett omfång.
@@ -94,8 +93,8 @@ Exempel: ':s/hje/hej/g' ändrar alla förekomster i raden och ':s/hje/hej/gc' ä
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Denna sektion innehåller extra fakta angående olika textkodningsformat.
+## Teckenkodning
+Denna sektion innehåller extra fakta angående olika teckenkodningsformat.
 Var karaktär som används i text på en dator måste representeras av ett numeriskt värde. 
 ASCII är ett kodningsformat på 7 bitar som ger 128 olika
 möjligheter till att spara karaktärer. 
